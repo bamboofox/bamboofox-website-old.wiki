@@ -5,3 +5,11 @@ Welcome to the bamboofox-website wiki!
 ```bash
 rake assets:precompile RAILS_ENV=production
 ```
+
+## Add user to admin
+
+```bash
+rails console -e production
+user = User.find(id)
+user.add_role :admin
+```
